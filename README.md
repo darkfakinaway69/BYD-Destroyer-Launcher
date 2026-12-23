@@ -23,7 +23,9 @@ A home screen for BYD head units (DiLink 3.0, Android 10) in Material 3, based o
 
 > **Test version.** So far it has only been tried on an Android 10 emulator, **not in a car yet**. BYD's own launcher stays installed, and you can go back to it at any time.
 
-![Screens](docs/screens.png)
+![Home screen with car, weather and fuel cards](docs/home-1.webp)
+
+![Resizing a widget on the home screen](docs/home-2.webp)
 
 *Screens from an emulator, with made-up car, radio and weather values.*
 
