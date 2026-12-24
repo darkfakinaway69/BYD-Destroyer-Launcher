@@ -27,8 +27,6 @@ A home screen for BYD head units (DiLink 3.0, Android 10) in Material 3, based o
 
 ![Home screen with car, radio, navigation, assistant and camera widgets](docs/home-light-0.0.20.webp)
 
-![The same home screen in dark mode with another color](docs/home-dark-0.0.20.webp)
-
 ![The same home screen in the colors of the wallpaper](docs/home-wallpaper-0.0.20.webp)
 
 *The home screens are from an emulator, with made-up car and radio values.*
@@ -91,18 +89,7 @@ A home screen for BYD head units (DiLink 3.0, Android 10) in Material 3, based o
 
 **To remove it:** choose **Use BYD's again** under Default desktop first, then uninstall the app.
 
-## Tried in a car
-On a BYD Destroyer 05: becoming the default desktop, widgets of other apps, and the radio widget.
-
-**Not confirmed yet**
-- Split screen and app pairs
-- The frequency of radio stations that send their name instead
-- The four squares opening this apps list
-- Installing an update while it is the default desktop
-- Whether a tap on **Navigate to** starts the trip at once or shows the route first
-
-See the [changelog](CHANGELOG.md) for what is new.
-
 ## Notes
+- See the [changelog](CHANGELOG.md) for what is new.
 - Android 10. Made for the BYD Destroyer 05 (DiLink 3.0, 1920×1080). Use it at your own risk, and set it up while parked.
 - Not affiliated with BYD or Google. The app contains parts of BYD's launcher, which belong to BYD.
