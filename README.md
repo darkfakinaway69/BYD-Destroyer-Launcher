@@ -38,6 +38,7 @@ A home screen for BYD head units (DiLink 3.0, Android 10) in Material 3, based o
 - **Floating dock** with up to 8 apps, on the left, in the centre or on the right, as wide as you like
 - **Apps list** with search; swipe up to open it. Apps can be hidden
 - **Widgets of all your apps**, plus our own: time and date (several styles), weather, and music and radio
+- **Navigate to:** one tap starts navigation in Google Maps to Home, Work or any place you add
 - **Car cards:** tyres, doors and lights, battery and fuel, fuel use, gear, mode and range. These are widgets of [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services) 1.7.0 or later; the launcher also works without it
 - **Wallpaper & style:** 23 colour sets or the wallpaper's own colours, icon shapes, built-in wallpapers, your photos and live wallpapers
 - **BYD's usage trackers and web addresses are taken out**
@@ -56,6 +57,9 @@ A home screen for BYD head units (DiLink 3.0, Android 10) in Material 3, based o
 - Showing the station of BYD's own radio (play, next and previous use Android's media buttons)
 - Weather, which comes from the car's own weather app
 - The car cards inside this launcher
+- Whether a tap on **Navigate to** starts the trip at once or shows the route first
+
+See the [changelog](CHANGELOG.md) for what is new.
 
 ## Notes
 - Android 10. Made for the BYD Destroyer 05 (DiLink 3.0, 1920×1080). Use it at your own risk, and set it up while parked.
