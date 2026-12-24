@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.0
+
+The first stable version. It is the same as 0.0.20, with the new version number.
+
 ## 0.0.20
 
 ### New
