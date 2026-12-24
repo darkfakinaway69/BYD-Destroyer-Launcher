@@ -25,7 +25,7 @@ A home screen for BYD head units (DiLink 3.0, Android 10) in Material 3, based o
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/darkfakinaway69)
 
-> **Test version.** So far it has only been tried on an Android 10 emulator, **not in a car yet**. BYD's own launcher stays installed, and you can go back to it at any time.
+> **Early test version (0.0.1).** So far it has only been tried on an Android 10 emulator, **not in a car yet**. BYD's own launcher stays installed, and you can go back to it at any time.
 
 ![Home screen with car, weather and fuel cards](docs/home-1.webp)
 
@@ -34,15 +34,45 @@ A home screen for BYD head units (DiLink 3.0, Android 10) in Material 3, based o
 *Screens from an emulator, with made-up car, radio and weather values.*
 
 ## Features
-- **Home screen you arrange yourself:** hold and drag apps and widgets, resize widgets, choose rows and columns
-- **Floating dock** with up to 8 apps, on the left, in the centre or on the right, as wide as you like
-- **Apps list** with search; swipe up to open it. Apps can be hidden
-- **Widgets of all your apps**, plus our own: time and date (several styles), weather, and music and radio
-- **Navigate to:** one tap starts navigation in Google Maps to Home, Work or any place you add
-- **Car cards:** tyres, doors and lights, battery and fuel, fuel use, gear, mode and range. These are widgets of [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services) 1.7.0 or later; the launcher also works without it
-- **Wallpaper & style:** 23 colour sets or the wallpaper's own colours, icon shapes, built-in wallpapers, your photos and live wallpapers
-- **BYD's usage trackers and web addresses are taken out**
-- **Never covers the reversing camera:** it draws nothing over other apps
+
+**Home screen**
+- Hold and drag apps and widgets anywhere, also to another page or to **Remove**
+- Widgets of all your apps. Hold one to resize it with its handles
+- Grid of 4 to 8 columns and 2 to 5 rows, and **Arrange as tiles** to tidy up in one tap
+- Floating dock with up to 8 apps: left, centre or right, for left- or right-hand driving, and as wide as you like
+- Hold an empty spot for Wallpaper & style, Widgets and Home settings
+
+**Apps list**
+- Swipe up or tap **All apps**, with search
+- 5 to 9 columns, and long names on two lines
+- Hide apps you don't want to see
+- Hold an app for App info, Uninstall, Hide app or Add to home screen
+
+**Own cards** (all can be resized)
+- **Navigate to:** one tap starts navigation in Google Maps to Home, Work or any place you add, with its own name and icon
+- **Music and radio:** play, pause, next and previous, with the title and picture of what's playing
+- **Weather:** now, the next hours or the next days, always with the city, from the car's own weather app
+- **Time and date:** digital, stacked, analogue, one line or date only, with 12 or 24 hours, colour, weight, position and background
+
+**Car cards**
+- Tyres, doors and lights, battery and fuel, fuel use, and gear, mode and range
+- These are widgets of [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services) 1.7.0 or later. The launcher also works without it
+
+**Wallpaper & style**
+- A small preview of your own home screen
+- 23 colour sets, the same as in the other BYD Destroyer apps (Dusty Nebula is the default), or colours from your wallpaper
+- Five icon shapes: square, circle, two cookies and arch
+- Built-in designs, your own photos (move and zoom) and live wallpapers
+- Light and dark
+
+**In the car**
+- Can become the car's **default desktop**, for the home button and when the car starts. You can undo it at any time
+- Never covers the reversing camera: it draws nothing over other apps
+- BYD's usage trackers and web addresses are taken out
+
+**Updates**
+- Checks GitHub once a day, downloads a new version and shows what's new. Android always asks before it installs
+- **Home settings › Updates** has **Check now** and **Get test versions**. Turn that on for now: every version so far is a test version
 
 ## Install
 1. Download `BYD-Destroyer-Launcher.apk` from [**Releases**](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher/releases).
@@ -57,6 +87,7 @@ A home screen for BYD head units (DiLink 3.0, Android 10) in Material 3, based o
 - Showing the station of BYD's own radio (play, next and previous use Android's media buttons)
 - Weather, which comes from the car's own weather app
 - The car cards inside this launcher
+- Installing an update while it is the default desktop
 - Whether a tap on **Navigate to** starts the trip at once or shows the route first
 
 See the [changelog](CHANGELOG.md) for what is new.
