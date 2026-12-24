@@ -31,7 +31,11 @@ A home screen for BYD head units (DiLink 3.0, Android 10) in Material 3, based o
 
 ![The same home screen in the colors of the wallpaper](docs/home-wallpaper-0.0.20.webp)
 
-*Screens from an emulator, with made-up car and radio values.*
+*The home screens are from an emulator, with made-up car and radio values.*
+
+![The apps list in the car, with the car's own icons](docs/apps-list-0.0.20.webp)
+
+*The apps list in a BYD Destroyer 05 (a photo of the screen), with the car's own icons.*
 
 ## Features
 
