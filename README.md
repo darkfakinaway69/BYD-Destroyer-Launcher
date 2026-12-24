@@ -75,7 +75,7 @@ A home screen for BYD head units (DiLink 3.0, Android 10) in Material 3, based o
 - **Home settings › Updates** has **Check now** and **Get test versions**. Turn that on for now: every version so far is a test version
 
 ## Install
-1. Download `BYD-Destroyer-Launcher.apk` from [**Releases**](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher/releases).
+1. Download the newest `BYD-Destroyer-Launcher-<version>.apk` from [**Releases**](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher/releases).
 2. Install it on your head unit and open it like any other app.
 3. For the car cards, also install BYD Destroyer Services. Android asks once: tick **Always allow**, then **Create**.
 4. To make it the car's desktop: hold an empty spot › **Home settings** › **Default desktop** › **Make default**. This needs USB debugging on; the car asks once to allow it.
