@@ -25,45 +25,50 @@ A home screen for BYD head units (DiLink 3.0, Android 10) in Material 3, based o
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/darkfakinaway69)
 
-> **Early test version (0.0.1).** So far it has only been tried on an Android 10 emulator, **not in a car yet**. BYD's own launcher stays installed, and you can go back to it at any time.
+![Home screen with car, radio, navigation, assistant and camera widgets](docs/home-light-0.0.20.webp)
 
-![Home screen with car, weather and fuel cards](docs/home-1.webp)
+![The same home screen in dark mode with another color](docs/home-dark-0.0.20.webp)
 
-![Resizing a widget on the home screen](docs/home-2.webp)
+![The same home screen in the colors of the wallpaper](docs/home-wallpaper-0.0.20.webp)
 
-*Screens from an emulator, with made-up car, radio and weather values.*
+*Screens from an emulator, with made-up car and radio values.*
 
 ## Features
 
 **Home screen**
 - Hold and drag apps and widgets anywhere, also to another page or to **Remove**
 - Widgets of all your apps. Hold one to resize it with its handles
-- Grid of 4 to 8 columns and 2 to 5 rows, and **Arrange as tiles** to tidy up in one tap
-- Floating dock with up to 8 apps: left, centre or right, for left- or right-hand driving, and as wide as you like
-- Hold an empty spot for Wallpaper & style, Widgets and Home settings
+- Grid of 4 to 8 columns and 2 to 5 rows
+- Floating dock with up to 10 apps: left, centre or right, for left- or right-hand driving, and as wide as you like
+- Hold an empty spot for Wallpaper & style, Widgets, Home settings and **Add apps button**
 
 **Apps list**
 - Swipe up or tap **All apps**, with search
 - 5 to 9 columns, and long names on two lines
 - Hide apps you don't want to see
-- Hold an app for App info, Uninstall, Hide app or Add to home screen
+- The four squares in the car's own bar open this list too, once the launcher is the default desktop (BYD's may show for a moment first)
+- Hold an app for App info, Split screen, Make an app pair, Uninstall, Hide app or Add to home screen
 
 **Own cards** (all can be resized)
 - **Navigate to:** one tap starts navigation in Google Maps to Home, Work or any place you add, with its own name and icon
-- **Music and radio:** play, pause, next and previous, with the title and picture of what's playing
-- **Weather:** now, the next hours or the next days, always with the city, from the car's own weather app
-- **Time and date:** digital, stacked, analogue, one line or date only, with 12 or 24 hours, colour, weight, position and background
+- **Radio:** the station's frequency and name (FM or AM), previous, next and play, from the car's own radio. Android shows the station only to apps with notification access, so the launcher asks the car for that; it reads no notifications
+- **App pairs:** two apps in one card that open side by side
+- **Time and date:** digital, stacked, analogue, one line or date only, with 12 or 24 hours, color, weight, position and background
 
-**Car cards**
-- Tyres, doors and lights, battery and fuel, fuel use, and gear, mode and range
-- These are widgets of [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services) 1.7.0 or later. The launcher also works without it
+**Widgets of the other BYD Destroyer apps**
+- They take the launcher's colors, wallpaper colors too, and change with them. Each app has a switch for it, **Match launcher colors**
+- **[Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services)** 1.7.8 or later: tyres, doors and lights, battery and fuel, fuel use, and gear, mode and range
+- **[Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant)** 1.1.11 or later: talk or type
+- **[Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera)** 0.0.13 or later: photo, video and time lapse
+- The launcher also works without them
 
 **Wallpaper & style**
 - A small preview of your own home screen
-- 23 colour sets, the same as in the other BYD Destroyer apps (Dusty Nebula is the default), or colours from your wallpaper
+- 23 color sets, the same as in the other BYD Destroyer apps (Dusty Nebula is the default), or colors from your wallpaper
 - Five icon shapes: square, circle, two cookies and arch
 - Built-in designs, your own photos (move and zoom) and live wallpapers
-- Light and dark
+- Light and dark, with the car
+- **Redrawn icons for BYD apps**, if you want them (off at first)
 
 **In the car**
 - Can become the car's **default desktop**, for the home button and when the car starts. You can undo it at any time
@@ -72,21 +77,23 @@ A home screen for BYD head units (DiLink 3.0, Android 10) in Material 3, based o
 
 **Updates**
 - Checks GitHub once a day, downloads a new version and shows what's new. Android always asks before it installs
-- **Home settings › Updates** has **Check now** and **Get test versions**. Turn that on for now: every version so far is a test version
+- **Home settings › Updates** has **Check now** and **Get test versions**
 
 ## Install
 1. Download the newest `BYD-Destroyer-Launcher-<version>.apk` from [**Releases**](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher/releases).
 2. Install it on your head unit and open it like any other app.
-3. For the car cards, also install BYD Destroyer Services. Android asks once: tick **Always allow**, then **Create**.
+3. For the car widgets, also install BYD Destroyer Services. Android asks once: tick **Always allow**, then **Create**.
 4. To make it the car's desktop: hold an empty spot › **Home settings** › **Default desktop** › **Make default**. This needs USB debugging on; the car asks once to allow it.
 
 **To remove it:** choose **Use BYD's again** under Default desktop first, then uninstall the app.
 
-## Not confirmed in a car yet
-- Becoming the default desktop
-- Showing the station of BYD's own radio (play, next and previous use Android's media buttons)
-- Weather, which comes from the car's own weather app
-- The car cards inside this launcher
+## Tried in a car
+On a BYD Destroyer 05: becoming the default desktop, widgets of other apps, and the radio widget.
+
+**Not confirmed yet**
+- Split screen and app pairs
+- The frequency of radio stations that send their name instead
+- The four squares opening this apps list
 - Installing an update while it is the default desktop
 - Whether a tap on **Navigate to** starts the trip at once or shows the route first
 
