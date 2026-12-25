@@ -1,16 +1,23 @@
 # Changelog
 
-## 1.0.1.dev-1 (test version)
+## 1.0.1
 
-**This version can't install over an older one: uninstall the old one first, once.** It is signed with a new key, the same one as BYD Destroyer Services and Assistant. Later versions update normally again.
+**Coming from 1.0.0 or older? Uninstall the old version first, once.** This one is signed with a new key, the same one as BYD Destroyer Services and Assistant. If you have 1.0.1.dev-1, it updates normally, and later versions do too.
 
-1. If the launcher is your default desktop: Home settings › Default desktop › **Use BYD's again**. This also removes its small helper app, "BYD Destroyer Desktop".
+1. If the launcher is your default desktop: Home settings › Default desktop › **Use BYD's again**.
 2. Uninstall BYD Destroyer Launcher, then install this version.
 3. Set up your home screen again (its layout and settings are lost) and choose **Make default** again.
 
+### New
+
+- Clock: a new style, **Calendar** (weekday, large day, month), and four more ways to write the date: 25 Dec, Friday, 25/12/2026 and 2026-12-25. You pick them by today's date.
+- Time and date as **cards** that look like the other widgets, light and dark. In the widgets list they have their own group, "Time and date cards". A clock you already have: hold it › Customise › Background.
+
 ### Changed
 
-- The helper app "BYD Destroyer Desktop" has the launcher's icon.
+- A new clock takes only the space it needs, one square on most home screens, also after a new installation. Long dates use two lines there. Clocks you already have keep their size; hold one to resize it.
+- Holding an app moves the way Material 3 Expressive does: the icon gives under your finger, springs up, and the menu grows out of it.
+- The helper app "BYD Destroyer Desktop" has the launcher's icon. An older helper is replaced by itself, some seconds after the launcher starts.
 
 ### Fixed
 
