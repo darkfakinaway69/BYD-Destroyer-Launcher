@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.0.1.dev-1 (test version)
+
+**This version can't install over an older one: uninstall the old one first, once.** It is signed with a new key, the same one as BYD Destroyer Services and Assistant. Later versions update normally again.
+
+1. If the launcher is your default desktop: Home settings › Default desktop › **Use BYD's again**. This also removes its small helper app, "BYD Destroyer Desktop".
+2. Uninstall BYD Destroyer Launcher, then install this version.
+3. Set up your home screen again (its layout and settings are lost) and choose **Make default** again.
+
+### Changed
+
+- The helper app "BYD Destroyer Desktop" has the launcher's icon.
+
+### Fixed
+
+- With "Redrawn icons for BYD apps" off, the car's own apps show BYD's proper icons again. File Manager, Disable Autostart, DVR and others showed a wrong one since 0.0.12.
+
 ## 1.0.0
 
 The first stable version. It is the same as 0.0.20, with the new version number.
