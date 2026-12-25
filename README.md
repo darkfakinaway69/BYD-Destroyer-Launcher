@@ -21,7 +21,7 @@ Apps, [Morphe](https://morphe.software) patches, and tools made to work together
 
 # BYD Destroyer Launcher
 
-A home screen for BYD head units (DiLink 3.0, Android 10) in Material 3, based on BYD's own launcher. It installs like any other app.
+A Material 3 home screen for BYD head units (DiLink 3.0, Android 10). It installs like any other app and can become the car's default desktop. Since 1.0.2 it is an app of its own and contains nothing of BYD's launcher.
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/darkfakinaway69)
 
@@ -78,12 +78,14 @@ A home screen for BYD head units (DiLink 3.0, Android 10) in Material 3, based o
 
 **In the car**
 - Can become the car's **default desktop**, for the home button and when the car starts. You can undo it at any time
+- **Home settings › Default desktop** always says which one the home button opens now
+- If it ever keeps crashing, BYD's desktop comes back by itself
 - Never covers the reversing camera: it draws nothing over other apps
-- BYD's usage trackers and web addresses are taken out
+- No trackers. It only goes online for its updates
 
 **Updates**
 - Checks GitHub once a day, downloads a new version and shows what's new. Android always asks before it installs
-- **Home settings › Updates** has **Check now** and **Get test versions**
+- **Home settings › Updates** has **Check now** and **Get test versions**: newer, but not tried in the car yet
 
 ## Install
 1. Download the newest `BYD-Destroyer-Launcher-<version>.apk` from [**Releases**](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher/releases).
@@ -96,4 +98,6 @@ A home screen for BYD head units (DiLink 3.0, Android 10) in Material 3, based o
 ## Notes
 - See the [changelog](CHANGELOG.md) for what is new.
 - Android 10. Made for the BYD Destroyer 05 (DiLink 3.0, 1920×1080). Use it at your own risk, and set it up while parked.
-- Not affiliated with BYD or Google. The app contains parts of BYD's launcher, which belong to BYD.
+- Navigate to needs no Maps patch. Home and Work come from your Google Maps account, or type an address.
+- Not affiliated with BYD or Google.
+

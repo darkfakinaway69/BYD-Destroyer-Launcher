@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.0.2
+
+This is a big change inside: the launcher is now an app of its own and no longer built on BYD's launcher. It looks and works the same, and your home screen, settings and widgets stay when you update from 1.0.1.
+
+### Changed
+
+- **An app of its own.** Nothing of BYD's launcher is in it any more. The download is about 0.5 MB instead of 38 MB, and BYD's old apps list no longer loads in the background.
+- **Default desktop is clearer.** The page says which desktop the home button opens now, with a tick when it is this launcher. After "Make default" it says "Done. This launcher is now the default"; "Use BYD's again" is there when you open the page again.
+
+### Fixed
+
+- A tap on the clock opens the clock app. Android refused it before, without a word.
+- The radio widget no longer shows 98.7 after you opened the widgets list while the radio was paused.
+- If the launcher ever keeps crashing, BYD's desktop comes back after four crashes, however slow they are.
+- "Use BYD's again" no longer says it worked when it didn't.
+- "Make default" can't clash any more with the helper app being replaced.
+- A damaged ADB key repairs itself; the car then asks once more to allow USB debugging.
+
 ## 1.0.1
 
 **Coming from 1.0.0 or older? Uninstall the old version first, once.** This one is signed with a new key, the same one as BYD Destroyer Services and Assistant. If you have 1.0.1.dev-1, it updates normally, and later versions do too.
