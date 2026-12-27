@@ -15,13 +15,13 @@ Apps, [Morphe](https://morphe.software) patches, and tools made to work together
 - **[Files (DocumentsUI)](https://github.com/darkfakinaway69/documentsui-for-byd-destroyer)** — Runs Google's Files (DocumentsUI) on Android 10 BYD head units with internal storage, Downloads, SD card, and USB drive support.
 
 **Tools**
-- **[LiveKit wake word maker](https://github.com/darkfakinaway69/livekit-wakeword-maker)** — Generates custom on-device `.onnx` wake word models on your own Windows PC, free, for BYD Destroyer Assistant 1.1.12 and newer. An NVIDIA graphics card is recommended; without one it takes many hours.
+- **[LiveKit wake word maker](https://github.com/darkfakinaway69/livekit-wakeword-maker)** — Generates custom on-device `.onnx` wake word models on your own Windows PC, free, for BYD Destroyer Assistant. An NVIDIA graphics card is recommended; without one it takes many hours.
 
 ---
 
 # BYD Destroyer Launcher
 
-A Material 3 home screen for BYD head units (DiLink 3.0, Android 10). It installs like any other app and can become the car's default desktop. Since 1.0.2 it is an app of its own and contains nothing of BYD's launcher.
+A Material 3 home screen for BYD head units (DiLink 3.0, Android 10). It installs like any other app and can become the car's default desktop. It is an app of its own and contains nothing of BYD's launcher.
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/darkfakinaway69)
 
