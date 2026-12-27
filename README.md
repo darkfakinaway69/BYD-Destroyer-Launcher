@@ -25,15 +25,15 @@ A Material 3 home screen for BYD head units (DiLink 3.0, Android 10). It install
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/darkfakinaway69)
 
-![Home screen with car, radio, navigation, assistant and camera widgets](docs/home-light-0.0.20.webp)
+![Home screen with car, radio, navigation, assistant and camera widgets](docs/home-light-1.0.5.webp)
 
-![The same home screen in the colors of the wallpaper](docs/home-wallpaper-0.0.20.webp)
+![The same home screen in the colors of the wallpaper](docs/home-wallpaper-1.0.5.webp)
 
 *The home screens are from an emulator, with made-up car and radio values.*
 
 ![The home screen in the car](docs/home-car-1.0.0.webp)
 
-*The home screen in a BYD Destroyer 05 (a photo of the screen, with an example song, station and assistant name).*
+*The home screen in a BYD Destroyer 05 (a photo of the screen with version 1.0.0, so with older cards, and an example song, station and assistant name).*
 
 ![The apps list in the car, with the car's own icons](docs/apps-list-0.0.20.webp)
 
