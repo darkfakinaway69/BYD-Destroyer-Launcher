@@ -21,7 +21,7 @@ Apps, [Morphe](https://morphe.software) patches, and tools made to work together
 
 # BYD Destroyer Launcher
 
-A Material 3 home screen for BYD head units (DiLink 3.0, Android 10). It installs like any other app and can be set as the car's default desktop.
+A Material 3 home screen for BYD head units (DiLink 3.0, Android 10). It installs like any other app and can become the car's default desktop. It is an app of its own and contains nothing of BYD's launcher.
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/darkfakinaway69)
 
@@ -37,6 +37,7 @@ A Material 3 home screen for BYD head units (DiLink 3.0, Android 10). It install
 - Hold and drag apps and widgets anywhere, also to another page or to **Remove**
 - Widgets of all your apps. Hold one to resize it with its handles
 - **Folders:** drag an app onto another one. Give the folder a name, sort it, add apps to it, or put it in the dock
+- **App pairs:** two apps in one card that open side by side. Hold an app in the apps list › **Make an app pair**
 - Grid of 3 to 10 columns and 2 to 8 rows, with the space around it as you like
 - Size of icons and names, colour of the names, or no names. Give any app your own name
 - **Notification dots**, with or without the number (off at first)
@@ -55,20 +56,18 @@ A Material 3 home screen for BYD head units (DiLink 3.0, Android 10). It install
 - The four squares in the car's own bar open this list too, once the launcher is the default desktop (BYD's may show for a moment first)
 - Hold an app for App info, Split screen, Make an app pair, Uninstall, Rename, Put in a folder, Hide app or Add to home screen
 
-**Own cards** (all can be resized)
-- **Navigate to:** one tap starts navigation in Google Maps to Home, Work or any place you add, with its own name and icon. As a tall or wide card with only Home and Work, or with all your places; hold a card › **Edit places** to choose what it shows, also its Maps and Add buttons
-- **Radio:** the station's frequency and name (FM or AM), previous, next and play, from the car's own radio. Android shows the station only to apps with notification access, so the launcher asks the car for that; it reads no notifications, and only counts them if you switch the dots on
-- **At a glance:** the date, and if you like the time, what is playing and the next alarm. Nothing from the internet
-- **Search bar:** opens the apps list with the keyboard. It searches your apps, not the web
-- **App pairs:** two apps in one card that open side by side
-- **Time and date:** digital, stacked, analogue, one line or date only, with 12 or 24 hours, color, weight, position and background
-
-**Widgets of the other BYD Destroyer apps**
-- They take the launcher's colors, wallpaper colors too, and change with them. Each app has a switch for it, **Match launcher colors**
+**Widgets**
+- **BYD Destroyer Launcher**, its own:
+  - **Navigate to:** one tap starts navigation in Google Maps to Home, Work or any place you add, with its own name and icon. As a tall or wide card with only Home and Work, or with all your places; hold a card › **Edit places** to choose what it shows, also its Maps and Add buttons
+  - **Radio:** the station's frequency and name (FM or AM), previous, next and play, from the car's own radio. Android shows the station only to apps with notification access, so the launcher asks the car for that; it reads no notifications, and only counts them if you switch the dots on
+  - **At a glance:** the date, and if you like the time, what is playing and the next alarm. Nothing from the internet
+  - **Search bar:** opens the apps list with the keyboard. It searches your apps, not the web
+  - **Time and date:** digital, stacked, analogue, one line or date only, with 12 or 24 hours, color, weight, position and background
 - **[BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services)**: tyres, doors and lights, battery and fuel, fuel use, and gear, mode and range
 - **[BYD Destroyer Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant)**: talk or type
 - **[BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera)**: photo, video and time lapse
-- The launcher also works without them
+- The widgets of the other BYD Destroyer apps take the launcher's colors, wallpaper colors too, and change with them. Each app has a switch for it, **Match launcher colors**
+- The launcher also works without the other apps
 
 **Wallpaper & style**
 - A small preview of your own home screen
