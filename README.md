@@ -65,9 +65,9 @@ A Material 3 home screen for BYD head units (DiLink 3.0, Android 10). It install
 
 **Widgets of the other BYD Destroyer apps**
 - They take the launcher's colors, wallpaper colors too, and change with them. Each app has a switch for it, **Match launcher colors**
-- **[Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services)** 1.7.8 or later: tyres, doors and lights, battery and fuel, fuel use, and gear, mode and range
-- **[Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant)** 1.1.11 or later: talk or type
-- **[Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera)** 0.0.13 or later: photo, video and time lapse
+- **[BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services)**: tyres, doors and lights, battery and fuel, fuel use, and gear, mode and range
+- **[BYD Destroyer Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant)**: talk or type
+- **[BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera)**: photo, video and time lapse
 - The launcher also works without them
 
 **Wallpaper & style**
