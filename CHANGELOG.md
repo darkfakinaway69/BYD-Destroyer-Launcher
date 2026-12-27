@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.0.5
+
+### What's new in 1.0.5
+
+### Changed
+
+- **App pairs look like the other widgets:** two separate tiles, each with the app's logo and its name under it. The names are no longer cut when you make the widget larger.
+- A logo on a white icon now lies directly on the tile, without a second white box around it.
+
+Your home screen stays as you arranged it.
+
+This version was tested on an emulator, not in a car yet.
+
 ## 1.0.4
 
 ### What's new in 1.0.4
