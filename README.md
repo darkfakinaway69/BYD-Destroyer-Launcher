@@ -44,20 +44,30 @@ A Material 3 home screen for BYD head units (DiLink 3.0, Android 10). It install
 **Home screen**
 - Hold and drag apps and widgets anywhere, also to another page or to **Remove**
 - Widgets of all your apps. Hold one to resize it with its handles
-- Grid of 4 to 8 columns and 2 to 5 rows
-- Floating dock with up to 10 apps: left, centre or right, for left- or right-hand driving, and as wide as you like
+- **Folders:** drag an app onto another one. Give the folder a name, sort it, add apps to it, or put it in the dock
+- Grid of 3 to 10 columns and 2 to 8 rows, with the space around it as you like
+- Size of icons and names, colour of the names, or no names. Give any app your own name
+- **Notification dots**, with or without the number (off at first)
+- **Lock home screen**, so nothing is moved by accident
+- Floating dock with up to 10 apps: left, centre or right, for left- or right-hand driving, and as wide as you like. Its background, corners, icon size and names can be changed too
+- **Gestures:** choose what swiping up or down (one or two fingers), a double tap, home and back do: apps list, search, notifications, recent apps, the assistant or any app
+- **Backup:** save your home screen and settings to a file, and read it back
 - Hold an empty spot for Wallpaper & style, Widgets, Home settings and **Add apps button**
 
 **Apps list**
 - Swipe up or tap **All apps**, with search
-- 5 to 9 columns, and long names on two lines
+- 3 to 10 columns, row height, icon size, and long names on two lines
+- Folders in the list too: hold an app › **Put in a folder**
+- Your most used apps on top, if you want them. They are counted in the car only
 - Hide apps you don't want to see
 - The four squares in the car's own bar open this list too, once the launcher is the default desktop (BYD's may show for a moment first)
-- Hold an app for App info, Split screen, Make an app pair, Uninstall, Hide app or Add to home screen
+- Hold an app for App info, Split screen, Make an app pair, Uninstall, Rename, Put in a folder, Hide app or Add to home screen
 
 **Own cards** (all can be resized)
-- **Navigate to:** one tap starts navigation in Google Maps to Home, Work or any place you add, with its own name and icon
-- **Radio:** the station's frequency and name (FM or AM), previous, next and play, from the car's own radio. Android shows the station only to apps with notification access, so the launcher asks the car for that; it reads no notifications
+- **Navigate to:** one tap starts navigation in Google Maps to Home, Work or any place you add, with its own name and icon. As a tall or wide card with only Home and Work, or with all your places; hold a card › **Edit places** to choose what it shows, also its Maps and Add buttons
+- **Radio:** the station's frequency and name (FM or AM), previous, next and play, from the car's own radio. Android shows the station only to apps with notification access, so the launcher asks the car for that; it reads no notifications, and only counts them if you switch the dots on
+- **At a glance:** the date, and if you like the time, what is playing and the next alarm. Nothing from the internet
+- **Search bar:** opens the apps list with the keyboard. It searches your apps, not the web
 - **App pairs:** two apps in one card that open side by side
 - **Time and date:** digital, stacked, analogue, one line or date only, with 12 or 24 hours, color, weight, position and background
 

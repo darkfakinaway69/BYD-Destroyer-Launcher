@@ -1,5 +1,61 @@
 # Changelog
 
+## 1.0.4
+
+### What's new in 1.0.4
+
+### New
+
+- **More Navigate to widgets:** a tall and a wide one with only Home and Work, and a tall one with all your places. Hold the home screen › Widgets › Navigate to.
+- **Choose the buttons:** hold a Navigate to card › Edit places to switch its Maps and Add buttons on or off.
+
+### Changed
+
+- The "One place" widget shows one place again. It starts with Home; choose another one under Edit places.
+
+Your home screen stays as you arranged it.
+
+This version was tested on an emulator, not in a car yet.
+
+## 1.0.3
+
+### What's new in 1.0.3
+
+Your home screen stays as you arranged it. The radio and Navigate to cards look new; the other new things are off, or stay as they were, until you choose them.
+
+### New look for the cards
+
+- **Radio:** the station with its name, square buttons instead of long ones, and the whole FM or AM band, which rises around your station while it plays.
+- **Navigate to:** Maps, your places and "Add" are equal tiles, with more places in the same space.
+- **Every size:** the radio, Navigate to, app pair and search cards fit any size, down to a single cell.
+- Borders, corners and text sizes match the newest widgets of the other BYD Destroyer apps.
+
+### New
+
+- **Folders.** Drag an app onto another one. Tap to open, hold an app inside to move it or drag it out. Folders also fit in the dock. In the apps list: hold an app › Put in a folder.
+- **At a glance**, a new widget: the date, and if you like the time, what is playing and the next alarm. Nothing from the internet.
+- **Search bar**, a new widget: opens the apps list with the keyboard. It searches your apps, not the web.
+- **Grid:** 3 to 10 columns, 2 to 8 rows, and the space at the sides and the top. Widgets can be made smaller than their app asks for, and keep their own corners.
+- **Icons and names:** their size, the colour of the names, or no names. Hold an app › Rename to give it your own name.
+- **Dock:** background, corners, icon size and names.
+- **Notification dots**, with or without the number.
+- **Gestures:** choose what swipes, a double tap, home and back do. They do nothing while the car is in reverse.
+- **Apps list:** row height, icon size, your most used apps on top, a see-through background, a scroll bar.
+- **Lock home screen**, pages that go round, and new apps on the home screen by themselves, each with a switch.
+- **Backup:** save your home screen and settings to the Downloads folder, and read them back.
+
+### Changed
+
+- Home settings has pages now: Grid, Icons, Dock, Folders, Apps list, Gestures and Backup. Several show your home screen in small while you choose.
+- No vibration in the launcher any more.
+
+### Fixed
+
+- In portrait the clock, date, radio, Navigate to and the dock keep the colors you chose.
+- The one-line clock is readable in a low cell.
+
+This version was tested on an emulator, not in a car yet.
+
 ## 1.0.2
 
 This is a big change inside: the launcher is now an app of its own and no longer built on BYD's launcher. It looks and works the same, and your home screen, settings and widgets stay when you update from 1.0.1.
