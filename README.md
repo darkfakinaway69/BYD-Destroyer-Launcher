@@ -21,7 +21,7 @@ Apps, [Morphe](https://morphe.software) patches, and tools made to work together
 
 # BYD Destroyer Launcher
 
-A Material 3 home screen for BYD head units (DiLink 3.0, Android 10). It installs like any other app and can become the car's default desktop. It is an app of its own and contains nothing of BYD's launcher.
+A Material 3 home screen for BYD head units (DiLink 3.0, Android 10). It installs like any other app and can be set as the car's default desktop.
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/darkfakinaway69)
 
