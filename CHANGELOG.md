@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.0.6
+
+### What's new in 1.0.6
+
+### Faster
+
+- **Split screen:** opening it and going back to the home screen is much quicker. Your cards and widgets stay in place.
+- **Widgets page:** opens much faster.
+
+Your home screen stays as you arranged it.
+
+This version was tested on an emulator, not in a car yet.
+
 ## 1.0.5
 
 ### What's new in 1.0.5
