@@ -11,8 +11,6 @@
 
 Your home screen stays as you arranged it.
 
-This version was tested on an emulator, not in a car yet.
-
 ## 1.0.5
 
 ### What's new in 1.0.5
@@ -23,8 +21,6 @@ This version was tested on an emulator, not in a car yet.
 - A logo on a white icon now lies directly on the tile, without a second white box around it.
 
 Your home screen stays as you arranged it.
-
-This version was tested on an emulator, not in a car yet.
 
 ## 1.0.4
 
@@ -40,8 +36,6 @@ This version was tested on an emulator, not in a car yet.
 - The "One place" widget shows one place again. It starts with Home; choose another one under Edit places.
 
 Your home screen stays as you arranged it.
-
-This version was tested on an emulator, not in a car yet.
 
 ## 1.0.3
 
@@ -79,8 +73,6 @@ Your home screen stays as you arranged it. The radio and Navigate to cards look 
 
 - In portrait the clock, date, radio, Navigate to and the dock keep the colors you chose.
 - The one-line clock is readable in a low cell.
-
-This version was tested on an emulator, not in a car yet.
 
 ## 1.0.2
 
@@ -274,7 +266,7 @@ The first stable version. It is the same as 0.0.20, with the new version number.
 
 ## 0.0.1
 
-First version under the new numbering. The app hasn't been tried in a car yet, so it starts at 0.0.1 instead of 1.x. It replaces the earlier test versions 1.5.0 and 1.6.0 and contains everything they had.
+First version under the new numbering. It replaces the earlier test versions 1.5.0 and 1.6.0 and contains everything they had.
 
 ### Added
 
