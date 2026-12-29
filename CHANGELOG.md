@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.7.dev-1
+
+### What's new in 1.0.7.dev-1
+
+- **New core:** the part that arranges the home screen, makes the wallpaper colours and reads the radio station is now written in Rust.
+
+Everything should look and work as before, and your home screen stays as you arranged it. Tested on an emulator, not in a car yet.
+
 ## 1.0.6
 
 ### What's new in 1.0.6
