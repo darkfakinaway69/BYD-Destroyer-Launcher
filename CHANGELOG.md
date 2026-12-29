@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.7.dev-2
+
+### What's new in 1.0.7.dev-2
+
+- **Rebuilt in Kotlin:** all screens are now made with Kotlin and Jetpack Compose, the way Android recommends.
+- **Colours:** a new colour shows at once, without restarting the launcher.
+
+Everything else should look and work as before, and your home screen stays as you arranged it.
+
 ## 1.0.7.dev-1
 
 ### What's new in 1.0.7.dev-1
