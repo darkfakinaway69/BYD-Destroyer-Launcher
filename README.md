@@ -6,11 +6,11 @@ Only tested on a BYD Destroyer 05 (DiLink 3.0, Android 10). I'd like to support 
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/darkfakinaway69)
 
-![Home screen with car, radio, navigation, assistant and camera widgets](docs/home-light-1.0.5.webp)
+![Home screen with car, radio, navigation, assistant and camera widgets](docs/home-light-1.0.7.webp)
 
-![The same home screen in the colors of the wallpaper](docs/home-wallpaper-1.0.5.webp)
+![The same home screen in the colors of the wallpaper](docs/home-wallpaper-1.0.7.webp)
 
-*Sample values shown.*
+![Split screen with BYD Destroyer Services and Voice side by side](docs/split-screen-1.0.7.webp)
 
 ## Features
 
