@@ -1,21 +1,29 @@
 # Changelog
 
-## 1.0.7.dev-2
+## 1.0.8
 
-### What's new in 1.0.7.dev-2
+### What's new in 1.0.8
 
-- **Rebuilt in Kotlin:** all screens are now made with Kotlin and Jetpack Compose, the way Android recommends.
-- **Colours:** a new colour shows at once, without restarting the launcher.
+- **Languages:** Español, Русский, 简体中文, Português (Brasil), ไทย and Bahasa Indonesia, next to English. The launcher follows your head unit's language, or pick one in **Home settings › Language**.
+- **Menus:** long lines show in full.
 
-Everything else should look and work as before, and your home screen stays as you arranged it.
+If a translation sounds wrong, please open an issue.
 
-## 1.0.7.dev-1
+Your home screen stays as you arranged it.
 
-### What's new in 1.0.7.dev-1
+## 1.0.7
 
-- **New core:** the part that arranges the home screen, makes the wallpaper colours and reads the radio station is now written in Rust.
+### What's new in 1.0.7
 
-Everything should look and work as before, and your home screen stays as you arranged it. Tested on an emulator, not in a car yet.
+- **New split screen:** two apps side by side at 30-70, 50-50 or 70-30. Maps always opens with 70%. Hold the bar to swap the apps, close both, or see one on the whole screen.
+- **Radio widgets:** five new designs that match the YouTube Music widgets, with the station's name and frequency.
+- **Rebuilt:** the whole launcher is now made in Kotlin and Rust.
+- **Phones:** Home settings fit narrow screens by themselves.
+- **New setting:** hide Android's "secondary displays" message, and other short system messages, while a split screen is open.
+
+The split screen needs the car's ADB. Try it for the first time while parked.
+
+Your home screen stays as you arranged it.
 
 ## 1.0.6
 

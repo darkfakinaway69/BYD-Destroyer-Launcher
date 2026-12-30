@@ -21,6 +21,7 @@ Only tested on a BYD Destroyer 05 (DiLink 3.0, Android 10). I'd like to support 
 - **Style:** 23 color sets or your wallpaper's colors, five icon shapes, light and dark.
 - **Gestures:** choose what swipes, a double tap, home and back do.
 - **Backup:** save your home screen to a file.
+- **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย and Bahasa Indonesia. Follows your head unit unless you pick one. The translations are drafts, so [corrections are welcome](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher/issues).
 - **Privacy:** no trackers. It only goes online for updates.
 
 ## Install
