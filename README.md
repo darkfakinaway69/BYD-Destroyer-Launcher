@@ -10,7 +10,7 @@ Only tested on a BYD Destroyer 05 (DiLink 3.0, Android 10). I'd like to support 
 
 ![The same home screen in the colors of the wallpaper](docs/home-wallpaper-1.0.7.webp)
 
-![Split screen with BYD Destroyer Services and Voice side by side](docs/split-screen-1.0.7.webp)
+![Split screen with Google Maps and YouTube Music side by side](docs/split-screen-music-1.0.7.webp)
 
 ## Features
 
