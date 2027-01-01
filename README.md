@@ -29,6 +29,7 @@ Only tested on a BYD Destroyer 05 (DiLink 3.0, Android 10). I'd like to support 
 1. Download the APK from [Releases](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher/releases) and install it.
 2. For the car widgets, also install Services. When Android asks, tick **Always allow**, then **Create**.
 3. To make it the car's home screen, hold an empty spot, then **Home settings → Default desktop → Make default**. This needs USB debugging.
+4. On BYD, untick the app and **BYD Destroyer Desktop** under **Disable Autostart**. Do this again after every update, or the home and apps buttons may stop working.
 
 **To remove it:** choose **Use BYD's again** under Default desktop first, then uninstall it.
 
