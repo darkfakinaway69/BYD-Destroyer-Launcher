@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.9
+
+### What's new in 1.0.9
+
+- **Apps button in the car's bar:** it opens this launcher's apps list again, and keeps doing so after the car starts. New switch in **Home settings › Apps list**, on by default. Needs **Default desktop**.
+- **Widgets:** they keep up with their apps, for example when you pause the music somewhere else.
+
+Your home screen stays as you arranged it.
+
 ## 1.0.8
 
 ### What's new in 1.0.8
